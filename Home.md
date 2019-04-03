@@ -1,1 +1,1 @@
-Welcome to the govro-design wiki! Security Test
+Welcome to the govro-design wiki
